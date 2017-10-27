@@ -2,7 +2,7 @@
 
 # Chinese Readers for Readers Live
 
-During Fall 2018, with research assistance from Sally, John has been working with a Chinese translation of 'The Image' from Samuel Beckett's _How It Is_. Bibliographic details as follows:
+During Fall 2017, with research assistance from Sally, John has been working with a Chinese translation of 'The Image' from Samuel Beckett's _How It Is_. Bibliographic details as follows:
 
 Beckett, Samuel. ‘形象 = the Image = Xingxiang.’ Translated by 余中先. In _是如何 = Comment C’est = How It Is = Shiruhe_. 贝克特选集 = Selected Works of Samuel Beckett = Beikete Xuanji, 132-137. Changsha: Hunan Wenyi Chubanshe, 1991.
 
