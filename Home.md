@@ -1,1 +1,1 @@
-Welcome to the ReadersJS wiki!
+# ReadersJS Wiki
